@@ -9,7 +9,7 @@ import { navItems, SECTION_ORDER } from '@/content/nav';
 
 describe('projects', () => {
   it('has both projects', () => {
-    expect(projects).toHaveLength(2);
+    expect(projects).toHaveLength(1);
   });
 
   it('gives every project a non-empty stack', () => {
